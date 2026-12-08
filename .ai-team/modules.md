@@ -1,0 +1,10 @@
+- SETUP: khởi tạo dự án, cấu trúc thư mục, cấu hình, database, trang khung | phụ thuộc: -
+- AUTH: xác thực người dùng, hồ sơ cá nhân, đếm ngược ngày thi, cài đặt nhắc học, TTS và giao diện Sáng/Tối | phụ thuộc: -
+- VOCAB: quản lý thư mục, bộ từ vựng cá nhân, bảng từ, nhập hàng loạt, đánh dấu thuộc và phát âm TTS | phụ thuộc: AUTH
+- ROADMAPS: quản lý lộ trình học, lọc tìm kiếm, ghim lộ trình và hiển thị tiến độ bộ từ mở 100% | phụ thuộc: AUTH
+- GAMIFICATION: hệ thống xu, sự kiện cộng thưởng, chuỗi ngày học, biểu đồ nhiệt 365 ngày và cửa hàng tự thưởng | phụ thuộc: AUTH
+- ADMIN: quản trị lộ trình và bộ từ chuẩn, quản trị vật phẩm cửa hàng, xuất nhập sao lưu dữ liệu | phụ thuộc: AUTH
+- SRS_PRACTICE: thuật toán SRS Lv0-Lv5, modal ôn tập SRS, API phiên học và 3 chế độ Flashcard, Quiz, Typing | phụ thuộc: VOCAB
+- AI_GEN: tạo từ vựng bằng AI theo chủ đề, giải nghĩa đọc hiểu bôi đen, OCR ảnh/PDF/DOCX và lưu hàng loạt | phụ thuộc: VOCAB
+- PRACTICE_MODES: bổ sung 3 chế độ luyện tập Listening, Matching, Mixed/Arcade Canvas và tổng kết phiên học | phụ thuộc: SRS_PRACTICE
+- DASHBOARD: tích hợp trang chủ tổng quan, đồng bộ thanh tiêu đề, tiến độ học, lộ trình đã ghim và ôn tập nhanh | phụ thuộc: ROADMAPS, SRS_PRACTICE, GAMIFICATION, AI_GEN

@@ -1,0 +1,27 @@
+{
+  "name": "personal-vocab-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "pnpm@11.18.0",
+  "engines": {
+    "node": ">=22.0.0",
+    "pnpm": ">=11.0.0"
+  },
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c cyan,green \"pnpm --filter @vocab/api dev\" \"pnpm --filter @vocab/web dev\"",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "pnpm -r lint",
+    "test": "pnpm -r test",
+    "db:init": "node database/init-db.mjs",
+    "db:generate": "pnpm --filter @vocab/api db:generate",
+    "db:push": "pnpm --filter @vocab/api db:push",
+    "db:seed": "pnpm --filter @vocab/api db:seed"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "dotenv": "^16.4.7",
+    "mysql2": "^3.12.0",
+    "typescript": "^5.8.2"
+  }
+}

@@ -1,0 +1,371 @@
+{
+  "roadmaps": [
+    {
+      "id": "10000000-0000-4000-8000-000000000001",
+      "slug": "ielts-academic-core",
+      "title": "IELTS Academic Core Band 6.5+",
+      "description": "Lộ trình từ vựng học thuật trọng tâm cho kỹ năng Reading & Writing IELTS, mở khóa 100% hoàn toàn miễn phí cho tự học cá nhân.",
+      "category": "IELTS",
+      "level": "B2-C1",
+      "coverImage": null,
+      "isPublished": true,
+      "decks": [
+        {
+          "id": "20000000-0000-4000-8000-000000000001",
+          "title": "Unit 1: Environment & Sustainability",
+          "description": "Từ vựng chủ đề môi trường, biến đổi khí hậu và phát triển bền vững.",
+          "sortOrder": 1,
+          "words": [
+            {
+              "id": "30000000-0000-4000-8000-000000000001",
+              "term": "sustainable",
+              "ipa": "/səˈsteɪ.nə.bəl/",
+              "partOfSpeech": "adj",
+              "meaning": "bền vững, có thể duy trì lâu dài",
+              "exampleEn": "Governments should invest more in sustainable energy sources.",
+              "exampleVi": "Các chính phủ nên đầu tư nhiều hơn vào các nguồn năng lượng bền vững.",
+              "sortOrder": 1
+            },
+            {
+              "id": "30000000-0000-4000-8000-000000000002",
+              "term": "mitigate",
+              "ipa": "/ˈmɪt.ɪ.ɡeɪt/",
+              "partOfSpeech": "verb",
+              "meaning": "giảm nhẹ, làm dịu bớt tác động",
+              "exampleEn": "Planting urban trees helps mitigate the effects of extreme heat.",
+              "exampleVi": "Trồng cây xanh đô thị giúp giảm nhẹ tác động của nắng nóng cực đoan.",
+              "sortOrder": 2
+            },
+            {
+              "id": "30000000-0000-4000-8000-000000000003",
+              "term": "biodiversity",
+              "ipa": "/ˌbaɪ.əʊ.daɪˈvɜː.sə.ti/",
+              "partOfSpeech": "noun",
+              "meaning": "đa dạng sinh học",
+              "exampleEn": "Deforestation poses a severe threat to global biodiversity.",
+              "exampleVi": "Nạn phá rừng gây ra mối đe dọa nghiêm trọng đối với đa dạng sinh học toàn cầu.",
+              "sortOrder": 3
+            },
+            {
+              "id": "30000000-0000-4000-8000-000000000004",
+              "term": "emission",
+              "ipa": "/ɪˈmɪʃ.ən/",
+              "partOfSpeech": "noun",
+              "meaning": "sự phát thải, khí thải",
+              "exampleEn": "Stricter regulations are needed to curb carbon emissions.",
+              "exampleVi": "Cần có các quy định chặt chẽ hơn để kiềm chế lượng khí thải carbon.",
+              "sortOrder": 4
+            },
+            {
+              "id": "30000000-0000-4000-8000-000000000005",
+              "term": "renewable",
+              "ipa": "/rɪˈnjuː.ə.bəl/",
+              "partOfSpeech": "adj",
+              "meaning": "có thể tái tạo",
+              "exampleEn": "Solar and wind power are leading renewable alternatives to coal.",
+              "exampleVi": "Điện mặt trời và điện gió là các lựa chọn tái tạo hàng đầu thay thế than đá.",
+              "sortOrder": 5
+            },
+            {
+              "id": "30000000-0000-4000-8000-000000000006",
+              "term": "deplete",
+              "ipa": "/dɪˈpliːt/",
+              "partOfSpeech": "verb",
+              "meaning": "làm cạn kiệt",
+              "exampleEn": "Overfishing continues to deplete marine ecosystems.",
+              "exampleVi": "Đánh bắt quá mức tiếp tục làm cạn kiệt các hệ sinh thái biển.",
+              "sortOrder": 6
+            }
+          ]
+        },
+        {
+          "id": "20000000-0000-4000-8000-000000000002",
+          "title": "Unit 2: Education & Cognitive Skills",
+          "description": "Từ vựng học thuật về giáo dục, tư duy phản biện và phương pháp học tập.",
+          "sortOrder": 2,
+          "words": [
+            {
+              "id": "30000000-0000-4000-8000-000000000007",
+              "term": "curriculum",
+              "ipa": "/kəˈrɪk.jə.ləm/",
+              "partOfSpeech": "noun",
+              "meaning": "chương trình giảng dạy",
+              "exampleEn": "Digital literacy has become an essential part of the modern curriculum.",
+              "exampleVi": "Kỹ năng số đã trở thành một phần thiết yếu của chương trình giảng dạy hiện đại.",
+              "sortOrder": 1
+            },
+            {
+              "id": "30000000-0000-4000-8000-000000000008",
+              "term": "foster",
+              "ipa": "/ˈfɒs.tər/",
+              "partOfSpeech": "verb",
+              "meaning": "thúc đẩy, bồi dưỡng, nuôi dưỡng",
+              "exampleEn": "Project-based learning helps foster independent thinking.",
+              "exampleVi": "Học tập theo dự án giúp bồi dưỡng tư duy độc lập.",
+              "sortOrder": 2
+            },
+            {
+              "id": "30000000-0000-4000-8000-000000000009",
+              "term": "retention",
+              "ipa": "/rɪˈten.ʃən/",
+              "partOfSpeech": "noun",
+              "meaning": "khả năng ghi nhớ, sự lưu giữ",
+              "exampleEn": "Spaced repetition significantly improves long-term memory retention.",
+              "exampleVi": "Lặp lại ngắt quãng cải thiện đáng kể khả năng ghi nhớ dài hạn.",
+              "sortOrder": 3
+            },
+            {
+              "id": "30000000-0000-4000-8000-000000000010",
+              "term": "proficient",
+              "ipa": "/prəˈfɪʃ.ənt/",
+              "partOfSpeech": "adj",
+              "meaning": "thành thạo, giỏi",
+              "exampleEn": "Daily listening practice helps learners become proficient in English.",
+              "exampleVi": "Luyện nghe hằng ngày giúp người học trở nên thành thạo tiếng Anh.",
+              "sortOrder": 4
+            },
+            {
+              "id": "30000000-0000-4000-8000-000000000011",
+              "term": "analytical",
+              "ipa": "/ˌæn.əˈlɪt.ɪ.kəl/",
+              "partOfSpeech": "adj",
+              "meaning": "có tính phân tích",
+              "exampleEn": "Strong analytical skills are highly valued in academic research.",
+              "exampleVi": "Kỹ năng phân tích mạnh được đánh giá rất cao trong nghiên cứu học thuật.",
+              "sortOrder": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000002",
+      "slug": "toeic-office-essential",
+      "title": "TOEIC Office & Business 750+",
+      "description": "Bộ từ vựng thực chiến cho môi trường văn phòng, hợp đồng, họp hành và giao tiếp doanh nghiệp trong đề thi TOEIC.",
+      "category": "TOEIC",
+      "level": "B1-B2",
+      "coverImage": null,
+      "isPublished": true,
+      "decks": [
+        {
+          "id": "20000000-0000-4000-8000-000000000003",
+          "title": "Unit 1: Contracts & Negotiations",
+          "description": "Từ vựng về hợp đồng, thương lượng và điều khoản hợp tác.",
+          "sortOrder": 1,
+          "words": [
+            {
+              "id": "30000000-0000-4000-8000-000000000012",
+              "term": "negotiate",
+              "ipa": "/nɪˈɡəʊ.ʃi.eɪt/",
+              "partOfSpeech": "verb",
+              "meaning": "đàm phán, thương lượng",
+              "exampleEn": "Both companies agreed to negotiate the delivery schedule.",
+              "exampleVi": "Cả hai công ty đã đồng ý đàm phán về lịch giao hàng.",
+              "sortOrder": 1
+            },
+            {
+              "id": "30000000-0000-4000-8000-000000000013",
+              "term": "clause",
+              "ipa": "/klɔːz/",
+              "partOfSpeech": "noun",
+              "meaning": "điều khoản trong hợp đồng",
+              "exampleEn": "Please review the confidentiality clause before signing.",
+              "exampleVi": "Vui lòng xem kỹ điều khoản bảo mật trước khi ký.",
+              "sortOrder": 2
+            },
+            {
+              "id": "30000000-0000-4000-8000-000000000014",
+              "term": "comply",
+              "ipa": "/kəmˈplaɪ/",
+              "partOfSpeech": "verb",
+              "meaning": "tuân thủ quy định",
+              "exampleEn": "All suppliers must comply with international safety standards.",
+              "exampleVi": "Tất cả nhà cung cấp phải tuân thủ các tiêu chuẩn an toàn quốc tế.",
+              "sortOrder": 3
+            },
+            {
+              "id": "30000000-0000-4000-8000-000000000015",
+              "term": "obligation",
+              "ipa": "/ˌɒb.lɪˈɡeɪ.ʃən/",
+              "partOfSpeech": "noun",
+              "meaning": "nghĩa vụ, trách nhiệm bắt buộc",
+              "exampleEn": "The vendor fulfilled every contractual obligation ahead of time.",
+              "exampleVi": "Nhà cung cấp đã hoàn thành mọi nghĩa vụ hợp đồng trước thời hạn.",
+              "sortOrder": 4
+            },
+            {
+              "id": "30000000-0000-4000-8000-000000000016",
+              "term": "amendment",
+              "ipa": "/əˈmend.mənt/",
+              "partOfSpeech": "noun",
+              "meaning": "bản sửa đổi, bổ sung điều khoản",
+              "exampleEn": "Legal counsel drafted an amendment to extend the partnership.",
+              "exampleVi": "Cố vấn pháp lý đã soạn bản bổ sung để gia hạn quan hệ đối tác.",
+              "sortOrder": 5
+            }
+          ]
+        },
+        {
+          "id": "20000000-0000-4000-8000-000000000004",
+          "title": "Unit 2: Meetings & Project Operations",
+          "description": "Từ vựng điều phối dự án, lập lịch họp và báo cáo tiến độ.",
+          "sortOrder": 2,
+          "words": [
+            {
+              "id": "30000000-0000-4000-8000-000000000017",
+              "term": "agenda",
+              "ipa": "/əˈdʒen.də/",
+              "partOfSpeech": "noun",
+              "meaning": "chương trình nghị sự, nội dung cuộc họp",
+              "exampleEn": "The project manager circulated the meeting agenda yesterday.",
+              "exampleVi": "Quản lý dự án đã gửi nội dung cuộc họp từ hôm qua.",
+              "sortOrder": 1
+            },
+            {
+              "id": "30000000-0000-4000-8000-000000000018",
+              "term": "postpone",
+              "ipa": "/pəʊstˈpəʊn/",
+              "partOfSpeech": "verb",
+              "meaning": "trì hoãn, dời lại",
+              "exampleEn": "We decided to postpone the product launch until next Monday.",
+              "exampleVi": "Chúng tôi quyết định dời buổi ra mắt sản phẩm sang thứ Hai tới.",
+              "sortOrder": 2
+            },
+            {
+              "id": "30000000-0000-4000-8000-000000000019",
+              "term": "allocate",
+              "ipa": "/ˈæl.ə.keɪt/",
+              "partOfSpeech": "verb",
+              "meaning": "phân bổ (ngân sách, nguồn lực)",
+              "exampleEn": "The department will allocate additional budget for staff training.",
+              "exampleVi": "Phòng ban sẽ phân bổ thêm ngân sách cho việc đào tạo nhân sự.",
+              "sortOrder": 3
+            },
+            {
+              "id": "30000000-0000-4000-8000-000000000020",
+              "term": "milestone",
+              "ipa": "/ˈmaɪl.stəʊn/",
+              "partOfSpeech": "noun",
+              "meaning": "cột mốc quan trọng",
+              "exampleEn": "Completing the beta release was a major milestone for the team.",
+              "exampleVi": "Hoàn thành bản phát hành beta là một cột mốc lớn đối với nhóm.",
+              "sortOrder": 4
+            },
+            {
+              "id": "30000000-0000-4000-8000-000000000021",
+              "term": "streamline",
+              "ipa": "/ˈstriːm.laɪn/",
+              "partOfSpeech": "verb",
+              "meaning": "tinh gọn, tối ưu hóa quy trình",
+              "exampleEn": "New automation tools helped streamline our monthly reporting.",
+              "exampleVi": "Các công cụ tự động mới giúp tinh gọn quy trình báo cáo hằng tháng.",
+              "sortOrder": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "personalFolder": {
+    "id": "40000000-0000-4000-8000-000000000001",
+    "name": "Sổ tay cá nhân",
+    "icon": "book-open",
+    "color": "#b45309",
+    "sortOrder": 1
+  },
+  "personalDeck": {
+    "id": "20000000-0000-4000-8000-000000000101",
+    "title": "Từ vựng đọc báo hằng ngày",
+    "description": "Bộ từ mẫu cá nhân ghi chép trong quá trình đọc tin tức tiếng Anh.",
+    "sortOrder": 1,
+    "words": [
+      {
+        "id": "30000000-0000-4000-8000-000000000101",
+        "term": "resilient",
+        "ipa": "/rɪˈzɪl.jənt/",
+        "partOfSpeech": "adj",
+        "meaning": "kiên cường, nhanh phục hồi",
+        "exampleEn": "Local businesses proved remarkably resilient during the downturn.",
+        "exampleVi": "Các doanh nghiệp địa phương tỏ ra vô cùng kiên cường trong giai đoạn suy thoái.",
+        "sortOrder": 1
+      },
+      {
+        "id": "30000000-0000-4000-8000-000000000102",
+        "term": "breakthrough",
+        "ipa": "/ˈbreɪk.θruː/",
+        "partOfSpeech": "noun",
+        "meaning": "bước đột phá",
+        "exampleEn": "Scientists announced a breakthrough in battery storage technology.",
+        "exampleVi": "Các nhà khoa học công bố một bước đột phá trong công nghệ lưu trữ pin.",
+        "sortOrder": 2
+      },
+      {
+        "id": "30000000-0000-4000-8000-000000000103",
+        "term": "pragmatic",
+        "ipa": "/præɡˈmæt.ɪk/",
+        "partOfSpeech": "adj",
+        "meaning": "thực tế, thiết thực",
+        "exampleEn": "She took a pragmatic approach to solving the scheduling problem.",
+        "exampleVi": "Cô ấy áp dụng cách tiếp cận thực tế để giải quyết vấn đề lịch trình.",
+        "sortOrder": 3
+      }
+    ]
+  },
+  "storeItems": [
+    {
+      "id": "50000000-0000-4000-8000-000000000001",
+      "type": "AVATAR",
+      "name": "Cú Mèo Chăm Chỉ",
+      "description": "Biểu tượng chú cú đeo kính học khuya đầy kiên trì.",
+      "imageUrl": "/uploads/avatars/owl-scholar.svg",
+      "priceCoins": 50,
+      "isActive": true
+    },
+    {
+      "id": "50000000-0000-4000-8000-000000000002",
+      "type": "AVATAR",
+      "name": "Bút Máy Học Giả",
+      "description": "Avatar phong cách sổ tay cổ điển cho người ghi chép mỗi ngày.",
+      "imageUrl": "/uploads/avatars/fountain-pen.svg",
+      "priceCoins": 80,
+      "isActive": true
+    },
+    {
+      "id": "50000000-0000-4000-8000-000000000003",
+      "type": "WALLPAPER",
+      "name": "Bàn Học Đêm Mưa",
+      "description": "Khung cảnh bàn học ấm áp ánh đèn vàng bên cửa sổ mưa nhẹ.",
+      "imageUrl": "/uploads/wallpapers/rainy-desk.svg",
+      "priceCoins": 120,
+      "isActive": true
+    },
+    {
+      "id": "50000000-0000-4000-8000-000000000004",
+      "type": "WALLPAPER",
+      "name": "Thư Viện Mục Tiêu Đại Học",
+      "description": "Không gian thư viện cổ kính tạo cảm hứng ôn thi tập trung.",
+      "imageUrl": "/uploads/wallpapers/classic-library.svg",
+      "priceCoins": 150,
+      "isActive": true
+    },
+    {
+      "id": "50000000-0000-4000-8000-000000000005",
+      "type": "SPECIAL",
+      "name": "Huy Hiệu Chuỗi 30 Ngày",
+      "description": "Vật phẩm kỷ niệm cho tinh thần kỷ luật học từ vựng đều đặn.",
+      "imageUrl": "/uploads/avatars/streak-30-badge.svg",
+      "priceCoins": 200,
+      "isActive": true
+    },
+    {
+      "id": "50000000-0000-4000-8000-000000000006",
+      "type": "SPECIAL",
+      "name": "Gói Nhãn Dán Vở Ghi Chép",
+      "description": "Bộ sticker trang trí trang sổ tay cá nhân thêm sinh động.",
+      "imageUrl": "/uploads/avatars/notebook-stickers.svg",
+      "priceCoins": 90,
+      "isActive": true
+    }
+  ]
+}

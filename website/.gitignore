@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+.next/
+out/
+build/
+coverage/
+*.tsbuildinfo
+
+# Environment files
+.env
+.env.local
+.env.*.local
+apps/api/.env
+apps/web/.env
+
+# Local uploaded files (keep directory structure via .gitkeep)
+uploads/tts/*
+!uploads/tts/.gitkeep
+uploads/avatars/*
+!uploads/avatars/.gitkeep
+uploads/wallpapers/*
+!uploads/wallpapers/.gitkeep
+uploads/ocr/*
+!uploads/ocr/.gitkeep
+
+# Logs & OS
+*.log
+npm-debug.log*
+pnpm-debug.log*
+.DS_Store
+Thumbs.db
